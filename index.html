@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhenel | Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #fdf6f0; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="flex justify-between items-center py-5 px-8 md:px-16 bg-[#fcd4df] sticky top-0 z-50">
+
+        <a href="#" class="flex items-center gap-2">
+            <img src="logo.fjif" class="h-10 w-auto object-contain">
+            <span class="text-xl font-bold tracking-tighter text-gray-800"></span>
+        </a>
+        <div class="hidden md:flex space-x-8 items-center text-sm font-semibold">
+            <a href="#about" class="hover:text-pink-600 transition">About</a>
+            <a href="#mission-vision" class="hover:text-pink-600 transition">Mission & Vision</a>
+            <a href="#skills" class="hover:text-pink-600 transition">Skills</a>
+            <a href="#projects" class="hover:text-pink-600 transition">Projects</a>
+            <a href="#contact" class="hover:text-pink-600 transition">Contact</a>
+            <a href="#contact" class="bg-[#f9a8d4] text-white px-5 py-2 rounded-md hover:bg-pink-400 transition font-medium">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="flex flex-col-reverse md:flex-row items-center justify-between px-8 md:px-24 py-20">
+        <div class="md:w-1/2 space-y-4 mt-10 md:mt-0">
+            <h1 class="text-4xl md:text-5xl font-bold leading-tight">Hi, I'm <br> Jhenel Bon</h1>
+            <h2 class="text-xl md:text-2xl font-semibold">Aspiring <span class="text-pink-600">Frontend Developer</span></h2>
+            <div class="pt-4">
+                <a href="#projects" class="text-pink-600 text-sm font-bold hover:underline">View my work &rarr;</a>
+            </div>
+        </div>
+        <div class="md:w-1/2 flex justify-center md:justify-end">
+            <div class="w-64 h-80 bg-gray-900 rounded-lg shadow-xl overflow-hidden border-[6px] border-black relative">
+                 <img src="pic1.jfif" alt="Jhenel Bon" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="px-8 md:px-24 py-20 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            
+            <!-- Kaliwa: Bilog na Profile Image -->
+            <div class="w-full md:w-5/12 flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-black overflow-hidden shadow-lg">
+                     <img src="pic1.jfif" alt="Jhenel Bon" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <!-- Kanan: Text Content & Cards -->
+            <div class="w-full md:w-7/12 space-y-6">
+                <h2 class="text-3xl font-bold text-gray-900">About Me</h2>
+                
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    Hi! I'm <span class="font-bold text-gray-800">Jhenel Bon</span>, a 23-year-old Bachelor of Science in Information Technology (BSIT) student passionate about building functional, user-friendly digital solutions. I focus on turning ideas into working systems while continuously honing my skills in software development, web design, and IT fundamentals. Dedicated to growth and innovation, I aim to create technology that makes daily tasks simpler and more efficient.
+                </p>
+
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    I'm continously learning and exploring new tools and frameworks to improve my skills. Beyond coding, I enjoy listening to music and watching kdramas, reading books, that inspire creativity and problem-solving.
+                </p>
+
+                <!-- 3 Soft Pink/Cream Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                    
+                    <div class="bg-[#fde8ef] p-4 rounded-xl shadow-sm border border-pink-100">
+                        <h3 class="font-bold text-xs text-gray-800 mb-1">Frontend Dev</h3>
+                        <p class="text-[11px] text-gray-600 leading-normal">
+                            Skilled in React, Tailwind CSS, and modern UI principles.
+                        </p>
+                    </div>
+
+                    <div class="bg-[#fde8ef] p-4 rounded-xl shadow-sm border border-pink-100">
+                        <h3 class="font-bold text-xs text-gray-800 mb-1">Responsive Design</h3>
+                        <p class="text-[11px] text-gray-600 leading-normal">
+                            Creating layouts that work smoothly on all devices.
+                        </p>
+                    </div>
+
+                    <div class="bg-[#fde8ef] p-4 rounded-xl shadow-sm border border-pink-100">
+                        <h3 class="font-bold text-xs text-gray-800 mb-1">Creative Coding</h3>
+                        <p class="text-[11px] text-gray-600 leading-normal">
+                            Blending creativity with technical skills for unique solutions.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section id="mission-vision" class="px-8 md:px-24 py-20">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Mission Card -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-pink-100 hover:shadow-md transition flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-[#fcd4df] rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-bullseye text-pink-600 text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4 text-gray-800">My Mission</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    To craft responsive, user-friendly, and accessible web experiences through clean code and modern front-end technologies. I aim to continuously improve my technical skill set while turning complex ideas into intuitive digital interfaces.
+                </p>
+            </div>
+
+            <!-- Vision Card -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-pink-100 hover:shadow-md transition flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-[#fcd4df] rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-eye text-pink-600 text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4 text-gray-800">My Vision</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                    To become a full-fledged Frontend Developer capable of building impactful digital products. I envision contributing to collaborative tech projects, adapting to evolving industry trends, and delivering seamless user experiences worldwide.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="px-8 md:px-24 py-20 text-center bg-white">
+        <h2 class="text-3xl font-bold mb-4">My Tech Stack</h2>
+        <p class="text-sm text-gray-600 max-w-2xl mx-auto mb-12">I specialize in front-end web development, creating responsive and visually engaging websites using HTML5, CSS3, Tailwind CSS, JavaScript, and React.</p>
+        
+        <div class="flex flex-wrap justify-center gap-10 text-6xl">
+            <i class="fa-brands fa-html5 text-orange-500" title="HTML5"></i>
+            <i class="fa-brands fa-css3-alt text-blue-500" title="CSS3"></i>
+            <i class="fa-brands fa-js text-yellow-400" title="JavaScript"></i>
+            <i class="fa-brands fa-react text-cyan-400" title="React"></i>
+            <i class="fa-brands fa-git-alt text-red-500" title="Git"></i>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="px-8 md:px-24 py-20 bg-[#fdf6f0]">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <h2 class="text-3xl font-bold mb-3 text-gray-900">My Projects</h2>
+            <p class="text-xs text-gray-600 leading-relaxed">
+                Here are some of the projects I've worked on, showcasing my skills in creating functional, visually appealing, and user-friendly websites.
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            
+            <!-- Project 1: Flower Shop Website -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-pink-100 flex flex-col justify-between">
+                <div>
+                    <div class="h-52 overflow-hidden bg-gray-100 border-b border-gray-100">
+                        <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=600&auto=format&fit=crop" 
+                             alt="Flower Shop Website" 
+                             class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-base text-gray-900 mb-2">Flower Shop Website</h3>
+                        <p class="text-xs text-gray-600 mb-4 leading-relaxed min-h-[50px]">
+                            The Flower Shop is a static website designed to showcase a variety of flowers available for purchase. This website provides users with an easy-to-navigate interface to explore different flower types, view details, and make inquiries.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">HTML</span>
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">CSS</span>
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="#" class="inline-block bg-[#f9a8d4] text-white text-xs font-semibold px-5 py-2 rounded-md hover:bg-pink-400 transition shadow-sm">View Project</a>
+                </div>
+            </div>
+
+            <!-- Project 2: E-Commerce Web App -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-pink-100 flex flex-col justify-between">
+                <div>
+                    <div class="h-52 overflow-hidden bg-gray-100 border-b border-gray-100">
+                        <img src="pic2.fjif" 
+                             alt="E-Commerce Web App" 
+                             class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-base text-gray-900 mb-2">E-Commerce Web App</h3>
+                        <p class="text-xs text-gray-600 mb-4 leading-relaxed min-h-[50px]">
+                            An E-Commerce bookstore web application where users can browse, search, and purchase books online. Built with React, Node.js, and MongoDB — providing a smooth, and dynamic shopping experience.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">JavaScript</span>
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">React</span>
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">NodeJS</span>
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="#" class="inline-block bg-[#f9a8d4] text-white text-xs font-semibold px-5 py-2 rounded-md hover:bg-pink-400 transition shadow-sm">View Project</a>
+                </div>
+            </div>
+
+            <!-- Project 3: Clothing Website (Commission) -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition border border-pink-100 flex flex-col justify-between">
+                <div>
+                    <div class="h-52 overflow-hidden bg-gray-100 border-b border-gray-100">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&auto=format&fit=crop" 
+                             alt="Clothing Website (Commission)" 
+                             class="w-full h-full object-cover hover:scale-105 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-base text-gray-900 mb-2">Clothing Website (Commission)</h3>
+                        <p class="text-xs text-gray-600 mb-4 leading-relaxed min-h-[50px]">
+                            A clean, responsive, and user-friendly clothing site built with HTML and CSS. This static web project showcases a landing page, FAQ section, and styling using custom CSS.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">HTML</span>
+                            <span class="bg-[#fde8ef] text-pink-700 text-[10px] font-semibold px-2.5 py-1 rounded-full">CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <a href="#" class="inline-block bg-[#f9a8d4] text-white text-xs font-semibold px-5 py-2 rounded-md hover:bg-pink-400 transition shadow-sm">View Project</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-[#1a1a1a] text-white py-12 px-8 md:px-24">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-pink-400 font-bold mb-2">Jhenel</h3>
+                <p class="text-xs text-gray-400 leading-relaxed">Aspiring Frontend Developer passionate about creating clean, responsive, and modern websites.</p>
+            </div>
+            <div>
+                <h3 class="font-bold mb-3">Quick Links</h3>
+                <ul class="text-xs text-gray-400 space-y-2">
+                    <li><a href="#about" class="hover:text-white transition">About</a></li>
+                    <li><a href="#mission-vision" class="hover:text-white transition">Mission & Vision</a></li>
+                    <li><a href="#skills" class="hover:text-white transition">Skills</a></li>
+                    <li><a href="#projects" class="hover:text-white transition">Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold mb-3">Connect</h3>
+                <ul class="text-xs text-gray-400 space-y-2 mb-4">
+                    <li><i class="fa-solid fa-envelope mr-2"></i> jhenelbon@gmail.com</li>
+                    <li><i class="fa-solid fa-location-dot mr-2"></i> Manila, Philippines</li>
+                </ul>
+                <div class="flex space-x-4 text-xl">
+                    <a href="#" class="hover:text-pink-400 transition"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="hover:text-pink-400 transition"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-pink-400 transition"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-[10px] text-gray-600 mt-12">
+            &copy; 2026 Jhenel. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
